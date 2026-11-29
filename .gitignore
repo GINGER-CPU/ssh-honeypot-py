@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Honeypot runtime data: never commit captured credentials or private keys
+*.jsonl
+host_key
+host_key*
+*.log
+data/
